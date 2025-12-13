@@ -10,7 +10,7 @@
 <h1>H1</h1>
 <H2> H2</H2>
 <H3>H3</H3>
-<img scr = "https://images.squarespace-cdn.com/content/v1/55ef0e29e4b099e22cdc9eea/1461474613541-24VZKJWYYQRTLVFX48UF/image-asset.png" >
+<img src = "https://images.squarespace-cdn.com/content/v1/55ef0e29e4b099e22cdc9eea/1461474613541-24VZKJWYYQRTLVFX48UF/image-asset.png" >
 <a href = "https://www.youtube.com/watch?v=KTX_XSQUh9w"> Шедевро соулс 3 </a>
 
 
